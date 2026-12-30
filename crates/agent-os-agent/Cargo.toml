@@ -1,0 +1,21 @@
+[package]
+name = "agent-os-agent"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+agent-os-core.workspace = true
+agent-os-cursor.workspace = true
+agent-os-providers.workspace = true
+agent-os-uia.workspace = true
+agent-os-voice.workspace = true
+chrono.workspace = true
+cozy-chess = "0.3.4"
+parking_lot.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+uuid.workspace = true
+windows.workspace = true
