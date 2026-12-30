@@ -1,0 +1,15 @@
+[package]
+name = "agent-os-voice"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+agent-os-core.workspace = true
+cpal.workspace = true
+libloading.workspace = true
+ort.workspace = true
+parking_lot.workspace = true
+serde.workspace = true
+tokio.workspace = true
+tracing.workspace = true
