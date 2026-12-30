@@ -1,0 +1,40 @@
+[package]
+name = "agent-os-app"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "agentos"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+arboard.workspace = true
+agent-os-agent.workspace = true
+agent-os-core.workspace = true
+agent-os-cursor.workspace = true
+agent-os-providers.workspace = true
+agent-os-uia.workspace = true
+agent-os-voice.workspace = true
+chrono.workspace = true
+clap.workspace = true
+fontdue.workspace = true
+parking_lot.workspace = true
+rune.workspace = true
+rune-kit.workspace = true
+rune-theme-opencode.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tiny-skia.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+windows.workspace = true
+reqwest.workspace = true
+semver = "1"
+sha2 = "0.10"
+zip = { version = "6", default-features = false, features = ["deflate"] }
+
+[build-dependencies]
+image = { version = "0.25", default-features = false, features = ["ico", "png"] }
+winresource = "0.1"
